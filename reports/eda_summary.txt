@@ -1,0 +1,31 @@
+Exploratory Data Analysis Summary
+
+Dataset Overview
+Total records 10000
+Date range 2025-01-01 00:00:00 to 2025-12-31 00:00:00
+
+Salary Insights
+Average salary 150131.52 USD
+Median salary 150398.50 USD
+Salary range 50013.00 to 249990.00 USD
+
+Industry Distribution
+Quantum Computing 2519 postings (25.2 percent)
+Blockchain 2499 postings (25.0 percent)
+AI 2492 postings (24.9 percent)
+
+Location Distribution
+New York 1689 postings (16.9 percent)
+Singapore 1682 postings (16.8 percent)
+Tokyo 1673 postings (16.7 percent)
+Dubai 1660 postings (16.6 percent)
+London 1656 postings (16.6 percent)
+
+Remote Work Opportunities
+Yes 5089 postings (50.9 percent)
+No 4911 postings (49.1 percent)
+
+Company Size Distribution
+Large 3385 postings (33.9 percent)
+Medium 3328 postings (33.3 percent)
+Small 3287 postings (32.9 percent)

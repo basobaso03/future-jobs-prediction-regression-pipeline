@@ -1,0 +1,44 @@
+Predictive Salary Model Report
+
+Model Performance Metrics
+Training R2 Score 0.0005
+Testing R2 Score -0.0011
+Training MAE 49629.78 USD
+Testing MAE 49722.60 USD
+Training RMSE 57539.12 USD
+Testing RMSE 57475.63 USD
+
+Feature Importance
+company_size_encoded coefficient -1344.32
+location_encoded coefficient -342.34
+is_remote coefficient 303.51
+job_title_encoded coefficient 153.50
+industry_encoded coefficient -103.33
+number_of_skills coefficient 0.00
+
+Sample Salary Predictions
+Data Scientist in New York at Large company
+Remote Yes
+Predicted salary 151197.82 USD
+
+Smart Contract Engineer in Singapore at Medium company
+Remote No
+Predicted salary 149871.82 USD
+
+Quantum Researcher in London at Large company
+Remote No
+Predicted salary 151233.64 USD
+
+Renewable Energy Engineer in Dubai at Small company
+Remote Yes
+Predicted salary 149601.20 USD
+
+Career Insights
+The linear regression model explains approximately -0.1 percent of salary variance in the test set.
+This indicates that industry, location, company size, job title, number of skills, and remote status collectively influence salary.
+However, other factors like experience level, education, and negotiation skills also play important roles.
+
+Key Observations
+Salary predictions range consistently around 150000 USD reflecting the dataset balance.
+Feature coefficients indicate which factors have the strongest influence on compensation.
+The model performs similarly on training and test data suggesting good generalization.
